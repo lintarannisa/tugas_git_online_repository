@@ -1,1 +1,1 @@
-const tugassesi2 = "file tugas https://drive.google.com/drive/folders/1_JPAnWxDSdSgLnuTX_Zc1PwEzLTgyHOR?usp=sharing";
+const tugassesi2 = "file tugas https://drive.google.com/drive/folders/1gu32A_ML4O_OmeRD7h_rTL1d6QWMfmQf?usp=sharing";
